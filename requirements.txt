@@ -1,0 +1,38 @@
+# Pipecat with required services
+pipecat-ai
+# Note: Individual service packages may need to be installed separately
+# pip install pipecat-ai[groq] pipecat-ai[sarvam]
+
+# Web framework and WebSocket support
+fastapi
+uvicorn[standard]
+websockets
+python-multipart
+
+# Environment and utilities
+python-dotenv
+aiofiles
+aiohttp
+httpx
+
+# Memory and context management
+openai
+
+# Attendee integration
+requests
+
+# Audio processing
+numpy
+
+# Fallback TTS
+gtts
+
+# Audio conversion
+pydub
+
+# Voice Activity Detection
+webrtcvad
+
+#RAG
+chromadb
+sentence_transformers
